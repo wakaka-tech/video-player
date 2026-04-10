@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Resources/fullScreen.svg</file>
+        <file>Resources/last.svg</file>
+        <file>Resources/next.svg</file>
+        <file>Resources/pause.svg</file>
+        <file>Resources/play.svg</file>
+        <file>Resources/playOrder.svg</file>
+        <file>Resources/playRandom.svg</file>
+        <file>Resources/singleCycle.svg</file>
+        <file>Resources/sounds.svg</file>
+        <file>Resources/文件.svg</file>
+        <file>Resources/静音.svg</file>
+        <file>Resources/videoResources/horizon_video.mp4</file>
+        <file>Resources/videoResources/video_anan.mp4</file>
+        <file>Resources/videoResources/video_anan1.mp4</file>
+        <file>Resources/videoResources/video_anan2.mp4</file>
+        <file>Resources/videoResources/video_youyou.mp4</file>
+    </qresource>
+</RCC>
